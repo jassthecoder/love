@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE TEST YOU MUST PASS</title>
+
+<style>
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#ffeef5;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:800px;
+    margin:auto;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+h1{
+    text-align:center;
+    color:#e91e63;
+}
+
+.question{
+    margin:25px 0;
+}
+
+.question h3{
+    color:#444;
+}
+
+label{
+    display:block;
+    margin:8px 0;
+    cursor:pointer;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:#e91e63;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#d81b60;
+}
+
+#result{
+    margin-top:30px;
+    padding:20px;
+    border-radius:10px;
+    background:#fff5f8;
+    font-size:20px;
+    text-align:center;
+    display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ Girlfriend Test ❤️</h1>
+<p style="text-align:center;">Answer honestly 😄</p>
+
+<form id="quiz">
+
+<div class="question">
+<h3>1. How often do you think about your boyfriend?</h3>
+<label><input type="radio" name="q1" value="2"> Every day ❤️</label>
+<label><input type="radio" name="q1" value="1"> Sometimes</label>
+<label><input type="radio" name="q1" value="0"> Rarely</label>
+</div>
+
+<div class="question">
+<h3>2. Who texts first most of the time?</h3>
+<label><input type="radio" name="q2" value="2"> Me</label>
+<label><input type="radio" name="q2" value="1"> Both equally</label>
+<label><input type="radio" name="q2" value="0"> Him</label>
+</div>
+
+<div class="question">
+<h3>3. Would you remember our anniversary?</h3>
+<label><input type="radio" name="q3" value="2"> Definitely</label>
+<label><input type="radio" name="q3" value="1"> Maybe</label>
+<label><input type="radio" name="q3" value="0"> Probably not</label>
+</div>
+
+<div class="question">
+<h3>4. What's your favorite thing about him?</h3>
+<label><input type="radio" name="q4" value="2"> Personality</label>
+<label><input type="radio" name="q4" value="2"> Smile</label>
+<label><input type="radio" name="q4" value="2"> Everything ❤️</label>
+</div>
+
+<div class="question">
+<h3>5. Would you share your fries?</h3>
+<label><input type="radio" name="q5" value="2"> Always 🍟</label>
+<label><input type="radio" name="q5" value="1"> Maybe</label>
+<label><input type="radio" name="q5" value="0"> Never 😆</label>
+</div>
+
+<div class="question">
+<h3>6. Would you plan a surprise date?</h3>
+<label><input type="radio" name="q6" value="2"> Yes</label>
+<label><input type="radio" name="q6" value="1"> Maybe</label>
+<label><input type="radio" name="q6" value="0"> No</label>
+</div>
+
+<div class="question">
+<h3>7. How jealous do you get?</h3>
+<label><input type="radio" name="q7" value="2"> A little</label>
+<label><input type="radio" name="q7" value="1"> Sometimes</label>
+<label><input type="radio" name="q7" value="0"> Never</label>
+</div>
+
+<div class="question">
+<h3>8. Would you watch his favorite movie?</h3>
+<label><input type="radio" name="q8" value="2"> Of course</label>
+<label><input type="radio" name="q8" value="1"> If it's good</label>
+<label><input type="radio" name="q8" value="0"> Nope</label>
+</div>
+
+<div class="question">
+<h3>9. If he is sad, what would you do?</h3>
+<label><input type="radio" name="q9" value="2"> Comfort him</label>
+<label><input type="radio" name="q9" value="1"> Send a message</label>
+<label><input type="radio" name="q9" value="0"> Ignore it</label>
+</div>
+
+<div class="question">
+<h3>10. Would you introduce him to your friends?</h3>
+<label><input type="radio" name="q10" value="2"> Yes</label>
+<label><input type="radio" name="q10" value="1"> Maybe</label>
+<label><input type="radio" name="q10" value="0"> No</label>
+</div>
+
+<div class="question">
+<h3>11. Do you trust him?</h3>
+<label><input type="radio" name="q11" value="2"> Completely</label>
+<label><input type="radio" name="q11" value="1"> Mostly</label>
+<label><input type="radio" name="q11" value="0"> Not much</label>
+</div>
+
+<div class="question">
+<h3>12. How excited are you to meet him?</h3>
+<label><input type="radio" name="q12" value="2"> Very excited</label>
+<label><input type="radio" name="q12" value="1"> Excited</label>
+<label><input type="radio" name="q12" value="0"> Normal</label>
+</div>
+
+<div class="question">
+<h3>13. Would you support his dreams?</h3>
+<label><input type="radio" name="q13" value="2"> Always</label>
+<label><input type="radio" name="q13" value="1"> Sometimes</label>
+<label><input type="radio" name="q13" value="0"> No</label>
+</div>
+
+<div class="question">
+<h3>14. Do you enjoy spending time together?</h3>
+<label><input type="radio" name="q14" value="2"> Yes ❤️</label>
+<label><input type="radio" name="q14" value="1"> Sometimes</label>
+<label><input type="radio" name="q14" value="0"> Not really</label>
+</div>
+
+<div class="question">
+<h3>15. Do you love him?</h3>
+<label><input type="radio" name="q15" value="2"> Yes ❤️</label>
+<label><input type="radio" name="q15" value="1"> Maybe</label>
+<label><input type="radio" name="q15" value="0"> No</label>
+</div>
+
+<button type="button" onclick="calculateScore()">See Result ❤️</button>
+
+</form>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+
+function calculateScore(){
+
+let score=0;
+
+for(let i=1;i<=15;i++){
+
+let answer=document.querySelector('input[name="q'+i+'"]:checked');
+
+if(!answer){
+alert("Please answer Question "+i);
+return;
+}
+
+score+=parseInt(answer.value);
+
+}
+
+let text="";
+
+if(score>=27){
+text="❤️ Perfect Girlfriend! Score: "+score+"/30 ❤️";
+}
+else if(score>=20){
+text="🥰 Great Girlfriend! Score: "+score+"/30";
+}
+else if(score>=12){
+text="😊 Not Bad! Score: "+score+"/30";
+}
+else{
+text="😆 He deserves extra hugs! Score: "+score+"/30";
+}
+
+document.getElementById("result").style.display="block";
+document.getElementById("result").innerHTML=text;
+
+window.scrollTo({
+top:document.body.scrollHeight,
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+</body>
+</html>
